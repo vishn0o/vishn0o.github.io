@@ -1,9 +1,9 @@
 {
   "_source": {
     "account": "https://github.com/vishn0o",
-    "synced_at": "2026-12-01T01:37:07.917Z",
+    "synced_at": "2026-12-02T01:51:35.273Z",
     "sync_mode": "GITHUB_ACTIONS // MERGED WITH OVERRIDES.JSON",
-    "head_commit": "d2710fd",
+    "head_commit": "cb2db3a",
     "note": "Automatically synced via GitHub Actions and enriched with data/overrides.json."
   },
   "profile": {
@@ -59,7 +59,7 @@
         "Service Workers",
         "PWA"
       ],
-      "latest_commit_sha": "4371510",
+      "latest_commit_sha": "8cafafd",
       "updated_at": "2026-11-30T18:01:56Z",
       "html_url": "https://github.com/vishn0o/study-hub",
       "homepage": "https://vishn0o.github.io/study-hub/",
