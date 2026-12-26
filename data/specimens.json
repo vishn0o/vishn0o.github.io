@@ -1,9 +1,9 @@
 {
   "_source": {
     "account": "https://github.com/vishn0o",
-    "synced_at": "2026-12-26T12:44:23.997Z",
+    "synced_at": "2026-12-26T21:36:20.319Z",
     "sync_mode": "GITHUB_ACTIONS // MERGED WITH OVERRIDES.JSON",
-    "head_commit": "ed8d3f2",
+    "head_commit": "5447907",
     "note": "Automatically synced via GitHub Actions and enriched with data/overrides.json."
   },
   "profile": {
